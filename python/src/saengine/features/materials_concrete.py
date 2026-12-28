@@ -814,7 +814,7 @@ def embodied_carbon_mix(ctx: FeatureContext, values: dict[str, Any]) -> dict[str
             )
         ],
         notes=[
-            "OPC factor taken from SAEngine boq/data/carbon-factors.json; replace with supplier EPD values."
+            "OPC factor taken from SAEngine library/data/carbon-factors.json; replace with supplier EPD values."
         ],
     )
 
