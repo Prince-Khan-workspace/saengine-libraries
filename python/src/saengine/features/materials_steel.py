@@ -6,6 +6,7 @@ import math
 from typing import Any
 
 from saengine.codes import context as code_context
+from saengine.codes.report_clauses import in_force
 from saengine.design import steel_connections as SC
 from saengine.design.steel import fatigue as SF
 from saengine.design.steel import seismic as SS
@@ -22,7 +23,6 @@ from saengine.features import (
 )
 from saengine.features.materials_common import materials_or_default, require_materials
 from saengine.library.materials import Category
-from saengine.report.clauses import in_force
 
 _STEEL_GRADES = [
     ("A36", 250.0, 400.0, 200000.0),

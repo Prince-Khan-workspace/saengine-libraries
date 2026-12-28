@@ -6,6 +6,7 @@ import itertools
 import json
 from typing import Any
 
+from saengine.codes.report_clauses import in_force
 from saengine.features import (
     FeatureContext,
     FeatureInputError,
@@ -30,7 +31,6 @@ from saengine.features.objects_common import (
 )
 from saengine.library import objects as o
 from saengine.library.sections import section_properties
-from saengine.report.clauses import in_force
 
 
 @feature(

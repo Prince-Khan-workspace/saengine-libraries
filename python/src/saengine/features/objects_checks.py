@@ -6,6 +6,7 @@ import math
 from typing import Any
 
 from saengine.codes import context as code_context
+from saengine.codes.report_clauses import in_force
 from saengine.design.bars import column_min_clear, diameters
 from saengine.features import (
     FeatureContext,
@@ -29,7 +30,6 @@ from saengine.library import objects as o
 from saengine.library.check import check_library
 from saengine.library.modifiers import FrameModifiers, ShellModifiers, resolve_modifiers
 from saengine.library.sections import section_properties
-from saengine.report.clauses import in_force
 
 
 @feature(
@@ -717,7 +717,7 @@ def cover_clash(ctx: FeatureContext, values: dict[str, Any]) -> dict[str, Any]:
 )
 def lap_zone_check(ctx: FeatureContext, values: dict[str, Any]) -> dict[str, Any]:
     """Verify tension lap lengths of column and wall types fit inside permitted central splice zones."""
-    from saengine.drawings.detailing import column_lap, column_splice_region
+    from saengine.design.detailing import column_lap, column_splice_region
 
     lib, _ = objects_or_default(ctx)
     with in_force(ctx.root):

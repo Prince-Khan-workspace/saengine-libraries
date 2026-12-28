@@ -6,6 +6,7 @@ import math
 from typing import Any
 
 from saengine.codes import context as code_context
+from saengine.codes.report_clauses import in_force
 from saengine.design import masonry as M
 from saengine.design import masonry_anchors as MA
 from saengine.design.timber import connections as TC
@@ -31,7 +32,6 @@ from saengine.library.materials import (
     Mechanical,
     TimberProperties,
 )
-from saengine.report.clauses import in_force
 
 
 @feature(

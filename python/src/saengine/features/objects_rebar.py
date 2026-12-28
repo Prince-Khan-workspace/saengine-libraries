@@ -7,8 +7,9 @@ from typing import Any
 
 from saengine.codes import context as code_context
 from saengine.codes.bars import bar_mass
+from saengine.codes.report_clauses import in_force
+from saengine.design import bbs, detailing
 from saengine.design.bars import column_min_clear, diameters, min_slab_spacing, min_stirrup_spacing
-from saengine.drawings import bbs, detailing
 from saengine.features import (
     FeatureContext,
     FeatureInputError,
@@ -27,7 +28,6 @@ from saengine.features.objects_common import (
     require_root,
     save_export,
 )
-from saengine.report.clauses import in_force
 
 
 @feature(

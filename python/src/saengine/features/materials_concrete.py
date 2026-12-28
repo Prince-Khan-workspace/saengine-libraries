@@ -5,7 +5,7 @@ from __future__ import annotations
 import math
 from typing import Any
 
-from saengine.boq.costing import default_carbon_text, parse_carbon
+from saengine.codes.report_clauses import in_force
 from saengine.design.rc_detailing import (
     concrete_modulus as code_concrete_modulus,
 )
@@ -21,8 +21,8 @@ from saengine.features import (
     text,
 )
 from saengine.features.materials_common import parse_csv_rows, parse_numbers, parse_pairs
+from saengine.library.costing import default_carbon_text, parse_carbon
 from saengine.library.materials import modulus_of_rupture
-from saengine.report.clauses import in_force
 
 _SLUMP_CLASSES = {
     "S1": (10.0, 40.0),
@@ -814,7 +814,7 @@ def embodied_carbon_mix(ctx: FeatureContext, values: dict[str, Any]) -> dict[str
             )
         ],
         notes=[
-            "OPC factor taken from SAEngine boq/data/carbon-factors.json; replace with supplier EPD values."
+            "OPC factor taken from SAEngine library/data/carbon-factors.json; replace with supplier EPD values."
         ],
     )
 
