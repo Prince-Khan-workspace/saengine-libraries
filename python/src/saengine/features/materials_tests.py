@@ -10,6 +10,7 @@ from typing import Any
 import numpy as np
 
 from saengine.codes import context as code_context
+from saengine.codes.report_clauses import in_force
 from saengine.features import (
     FeatureContext,
     FeatureInputError,
@@ -30,7 +31,6 @@ from saengine.features.materials_common import (
     safe_json,
     save_export,
 )
-from saengine.report.clauses import in_force
 
 
 @feature(

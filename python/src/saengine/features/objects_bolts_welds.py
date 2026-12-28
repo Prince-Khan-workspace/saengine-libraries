@@ -5,6 +5,7 @@ from __future__ import annotations
 import math
 from typing import Any
 
+from saengine.codes.report_clauses import in_force
 from saengine.design import anchors as anchor_design
 from saengine.design import steel_connections as sc
 from saengine.features import (
@@ -19,7 +20,6 @@ from saengine.features import (
     text,
 )
 from saengine.library.objects import AnchorConcrete, FinPlateConnection
-from saengine.report.clauses import in_force
 
 
 @feature(

@@ -5,6 +5,7 @@ from __future__ import annotations
 import math
 from typing import Any
 
+from saengine.codes.report_clauses import in_force
 from saengine.design import walls as wall_design
 from saengine.design.rc_detailing import concrete_modulus
 from saengine.features import (
@@ -18,7 +19,6 @@ from saengine.features import (
     table,
     text,
 )
-from saengine.report.clauses import in_force
 
 
 @feature(
@@ -564,7 +564,7 @@ def wall_confinement(ctx: FeatureContext, values: dict[str, Any]) -> dict[str, A
 )
 def lap_zones(ctx: FeatureContext, values: dict[str, Any]) -> dict[str, Any]:
     """Locate and verify vertical wall bar lap zones outside plastic hinge regions."""
-    from saengine.drawings.detailing import lap_tension
+    from saengine.design.detailing import lap_tension
 
     with in_force(ctx.root):
         ld_lap = lap_tension(values["barDiaMm"], values["fyMpa"], values["fcMpa"]).value
@@ -1006,7 +1006,11 @@ def shear_key(ctx: FeatureContext, values: dict[str, Any]) -> dict[str, Any]:
 )
 def wall_footing_tie(ctx: FeatureContext, values: dict[str, Any]) -> dict[str, Any]:
     """Detail wall-to-footing starter dowels and check embedment depth into the footing."""
-    from saengine.drawings.detailing import development_compression, hook_development, lap_tension
+    from saengine.design.detailing import (
+        development_compression,
+        hook_development,
+        lap_tension,
+    )
 
     db, fc, fy = values["starterDiaMm"], values["fcMpa"], values["fyMpa"]
     with in_force(ctx.root):

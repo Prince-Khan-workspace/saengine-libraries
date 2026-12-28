@@ -5,7 +5,8 @@ from __future__ import annotations
 import math
 from typing import Any
 
-from saengine.boq.quantities import CEMENT_DENSITY, SAND_DENSITY, STONE_DENSITY
+from saengine.boq.quantities import CEMENT_DENSITY
+from saengine.codes.report_clauses import in_force
 from saengine.design.rc_detailing import concrete_modulus as code_concrete_modulus
 from saengine.design.rc_detailing import current_aggregate
 from saengine.features import (
@@ -50,7 +51,7 @@ from saengine.library.materials import (
     modulus_of_rupture,
     plausibility,
 )
-from saengine.report.clauses import in_force
+from saengine.library.quantity_rules import SAND_DENSITY, STONE_DENSITY
 
 _CATEGORY_GROUP = {
     "concrete": "Concrete",

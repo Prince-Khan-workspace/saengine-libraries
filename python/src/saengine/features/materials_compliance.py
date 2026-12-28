@@ -11,6 +11,7 @@ from typing import Any
 import openpyxl
 
 from saengine.codes import context as code_context
+from saengine.codes.report_clauses import in_force
 from saengine.design.rc_detailing import material_modulus
 from saengine.features import (
     FeatureContext,
@@ -35,7 +36,6 @@ from saengine.features.materials_common import (
 from saengine.library.check import check_library
 from saengine.library.defaults import default_material_library
 from saengine.library.materials import Category, modulus_of_rupture
-from saengine.report.clauses import in_force
 
 
 @feature(

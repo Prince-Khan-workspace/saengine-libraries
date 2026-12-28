@@ -5,6 +5,7 @@ from __future__ import annotations
 import math
 from typing import Any
 
+from saengine.codes.report_clauses import in_force
 from saengine.design.rc_detailing import concrete_modulus, effective_flange
 from saengine.features import (
     FeatureContext,
@@ -27,7 +28,6 @@ from saengine.features.objects_common import (
 from saengine.library import objects as o
 from saengine.library import steel_sections
 from saengine.library.sections import section_properties
-from saengine.report.clauses import in_force
 
 
 def _build_profile_from_params(
