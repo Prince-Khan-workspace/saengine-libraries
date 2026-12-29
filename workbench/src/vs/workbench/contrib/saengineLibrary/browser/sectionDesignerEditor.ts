@@ -35,7 +35,7 @@ import { ISaengineProjectService, partById } from '../../../services/saenginePro
 import { appendPropertyHeading, appendPropertyNote, EditorFrame } from '../../saengineProject/browser/editorFrame.js';
 import { RibbonSegmentedModel, RibbonSelectModel } from '../../saengineRibbon/browser/ribbonControls.js';
 import { renderChart } from '../../saengineFem/browser/femChart.js';
-import { svg } from '../../saengineSoil/browser/soilLog.js';
+import { svg } from '../../saengineProject/browser/svg.js';
 import { SectionDesignerInput } from './sectionDesignerInput.js';
 import { convertTextNodes } from '../../saengineProject/browser/displayUnitsTable.js';
 import {
