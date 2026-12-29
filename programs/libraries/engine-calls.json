@@ -1,0 +1,27 @@
+{
+	"calls": [
+		[
+			"section/analyse",
+			{
+				"text": "{\"schema\": \"saengine.section/1\", \"id\": \"S1\", \"name\": \"Column\", \"regions\": [{\"outline\": [[0, 0], [400, 0], [400, 600], [0, 600]], \"material\": \"C27.6\"}], \"bars\": [{\"x\": 60, \"y\": 60, \"dia\": 25}, {\"x\": 60, \"y\": 300, \"dia\": 25}, {\"x\": 60, \"y\": 540, \"dia\": 25}, {\"x\": 340, \"y\": 60, \"dia\": 25}, {\"x\": 340, \"y\": 300, \"dia\": 25}, {\"x\": 340, \"y\": 540, \"dia\": 25}], \"rebar\": \"B420DWR\"}",
+				"capacity": true,
+				"surface": true,
+				"momentCurvature": {
+					"P": 500,
+					"theta": 0
+				}
+			}
+		],
+		[
+			"library/objectSections",
+			{}
+		],
+		[
+			"library/designedSections",
+			{
+				"momentCurvature": true,
+				"axialKn": 400
+			}
+		]
+	]
+}

@@ -1,0 +1,83 @@
+{
+	"id": "libraries",
+	"name": "SAEngine Libraries",
+	"version": "0.1.0",
+	"product": {
+		"nameShort": "SAEngine Libraries",
+		"nameLong": "SAEngine Libraries",
+		"applicationName": "saengine-libraries",
+		"dataFolderName": ".saengine-libraries",
+		"sharedDataFolderName": ".saengine-libraries-shared",
+		"serverApplicationName": "saengine-libraries-server",
+		"serverDataFolderName": ".saengine-libraries-server",
+		"tunnelApplicationName": "saengine-libraries-tunnel",
+		"urlProtocol": "saengine-libraries",
+		"win32MutexName": "saengine-libraries",
+		"win32DirName": "SAEngine Libraries",
+		"win32NameVersion": "SAEngine Libraries",
+		"win32RegValueName": "SAEngineLibraries",
+		"win32AppUserModelId": "SAEngine.Libraries",
+		"win32ShellNameShort": "SAEngine Libraries",
+		"win32TunnelServiceMutex": "saengine-libraries-tunnelservice",
+		"win32TunnelMutex": "saengine-libraries-tunnel",
+		"win32x64AppId": "{{101D3475-5E1C-4754-A7E3-EB69F9A1EBE5}",
+		"win32arm64AppId": "{{C4FFE6A1-D3B4-405B-8C8A-7BBA7FED4C17}",
+		"win32x64UserAppId": "{{56F6EACF-17C3-4FD3-8637-7BF8784BB268}",
+		"win32arm64UserAppId": "{{93646924-3CEF-43B0-9E6E-40904F443D95}",
+		"darwinBundleIdentifier": "org.saengine.libraries",
+		"linuxDesktopName": "org.saengine.SAEngineLibraries",
+		"linuxIconName": "saengine-libraries",
+		"licenseUrl": "https://github.com/Prince-Khan-workspace/saengine-libraries/blob/main/LICENSE",
+		"serverLicenseUrl": "https://github.com/Prince-Khan-workspace/saengine-libraries/blob/main/LICENSE",
+		"reportIssueUrl": "https://github.com/Prince-Khan-workspace/saengine-libraries/issues/new",
+		"saengineProgram": {
+			"id": "libraries",
+			"name": "SAEngine Libraries",
+			"parts": ["materials", "objects"],
+			"homePart": "materials"
+		},
+		"saengineUpdate": {
+			"releasesUrl": "https://api.github.com/repos/Prince-Khan-workspace/saengine-libraries/releases?per_page=20",
+			"setupName": "SAEngine-Libraries"
+		},
+		"saengineSetup": {
+			"homeUrl": "https://github.com/Prince-Khan-workspace/saengine-libraries",
+			"fileTypes": false
+		}
+	},
+	"python": {
+		"project": "pyproject.toml",
+		"modules": [
+			"saengine.rpc.server",
+			"saengine.rpc.shared",
+			"saengine.rpc.programs.libraries",
+			"saengine.store.service",
+			"saengine.library.section_designer",
+			"sectionproperties",
+			"concreteproperties",
+			"ezdxf",
+			"openpyxl",
+			"opensees_studio.core",
+			"pydantic",
+			"pygls",
+			"numpy",
+			"shapely",
+			"pyproj",
+			"dulwich"
+		]
+	},
+	"viewers": [],
+	"extensions": [
+		"configuration-editing",
+		"json",
+		"json-language-features",
+		"markdown-basics",
+		"markdown-language-features",
+		"media-preview",
+		"saengine-language-pack-bn",
+		"search-result",
+		"theme-defaults",
+		"theme-saengine",
+		"theme-seti"
+	]
+}
